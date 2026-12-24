@@ -2,11 +2,17 @@
 
 # Brisa Alternador
 
+<p align="center"><img src="docs/tela.png" width="80%" alt="Captura de tela no tablet"></p>
+
 Troca de apps abertos (botão Home).
 
 Faz parte do **[Brisa OS](https://github.com/Brisa-OS/brisa-os)**, sistema Linux leve e feito para toque para o
 tablet Ainol Novo 7 (Allwinner A13). O desenvolvimento acontece no `brisa-os`; este repositório é uma cópia
 sincronizada a cada publicação, para quem quer estudar ou reaproveitar só este programa.
+
+## Como usar
+
+Toque no botão Home (ou em **Apps abertos** na cortina) para ver os apps abertos. Toque num cartão para voltar a ele, no **✕** para fechá-lo, ou em **Fechar todos**
 
 ## Hardware
 

@@ -2,11 +2,17 @@
 
 # Brisa Alternador
 
+<p align="center"><img src="docs/tela.png" width="80%" alt="Screenshot on the tablet"></p>
+
 Switch between open apps (Home button).
 
 Part of **[Brisa OS](https://github.com/Brisa-OS/brisa-os)**, a lightweight, touch-first Linux system for the Ainol
 Novo 7 tablet (Allwinner A13). Development happens in `brisa-os`; this repository is a copy synced on every
 release, for those who want to study or reuse just this program. The interface is in Brazilian Portuguese and English.
+
+## How to use
+
+Press Home (or **Open apps** in the quick panel) to see open apps. Tap a card to switch, **✕** to close it, or **Close all**
 
 ## Hardware
 
